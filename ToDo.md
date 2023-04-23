@@ -1,0 +1,4 @@
+- [ ] tests  
+- [ ] really nested queries (structured)  
+- [ ] support version_type param  
+- [ ] add ranges to query/facet  
